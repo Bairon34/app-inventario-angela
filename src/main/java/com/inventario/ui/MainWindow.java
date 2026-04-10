@@ -31,7 +31,7 @@ public class MainWindow extends JFrame {
     }
 
     private void configurarVentana() {
-        setTitle("📦 Sistema de Gestión de Inventario v1.0");
+        setTitle("📦 Angela");
         setDefaultCloseOperation(JFrame.DO_NOTHING_ON_CLOSE);
         setSize(1200, 800);
         setMinimumSize(new Dimension(900, 600));
@@ -76,7 +76,7 @@ public class MainWindow extends JFrame {
         panelTop.setBackground(COLOR_PRIMARIO);
         panelTop.setBorder(BorderFactory.createEmptyBorder(8, 15, 8, 15));
 
-        JLabel lblTitulo = new JLabel("  📦 SISTEMA DE GESTIÓN DE INVENTARIO");
+        JLabel lblTitulo = new JLabel("  📦");
         lblTitulo.setFont(new Font("Arial", Font.BOLD, 18));
         lblTitulo.setForeground(Color.WHITE);
 
@@ -106,8 +106,8 @@ public class MainWindow extends JFrame {
         tabbedPane.setBackground(COLOR_FONDO);
 
         // Mostrar pantalla de bienvenida hasta cargar archivo
-        JPanel panelBienvenida = crearPanelBienvenida();
-        tabbedPane.addTab("🏠 Inicio", panelBienvenida);
+        //JPanel panelBienvenida = crearPanelBienvenida();
+        //tabbedPane.addTab("🏠 Inicio", panelBienvenida);
 
         // ===== BARRA DE ESTADO =====
         JPanel panelEstado = new JPanel(new BorderLayout());
@@ -118,12 +118,12 @@ public class MainWindow extends JFrame {
         lblEstado.setFont(new Font("Arial", Font.PLAIN, 11));
         lblEstado.setForeground(Color.DARK_GRAY);
 
-        JLabel lblVersion = new JLabel("v1.0 | JDK 1.8 | Apache POI");
-        lblVersion.setFont(new Font("Arial", Font.PLAIN, 10));
-        lblVersion.setForeground(Color.GRAY);
+        //JLabel lblVersion = new JLabel("v1.0 | JDK 1.8 | Apache POI");
+        //lblVersion.setFont(new Font("Arial", Font.PLAIN, 10));
+        //lblVersion.setForeground(Color.GRAY);
 
         panelEstado.add(lblEstado, BorderLayout.WEST);
-        panelEstado.add(lblVersion, BorderLayout.EAST);
+       // panelEstado.add(lblVersion, BorderLayout.EAST);
 
         add(panelTop, BorderLayout.NORTH);
         add(tabbedPane, BorderLayout.CENTER);
